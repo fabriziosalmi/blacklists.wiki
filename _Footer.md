@@ -1,0 +1,1 @@
+Domains Blacklist · [Site](https://fabriziosalmi.github.io/blacklists/) · [SOURCES.md](https://github.com/fabriziosalmi/blacklists/blob/main/SOURCES.md) · [Report a false positive](https://github.com/fabriziosalmi/blacklists/issues/new/choose) · Tooling GPL-3.0; the generated list is an aggregate under each source's own licence
