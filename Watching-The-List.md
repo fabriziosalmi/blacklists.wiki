@@ -1,6 +1,6 @@
 # Watching the list
 
-An aggregate of 46 upstream sources changes every day for reasons nobody here controls. The published statistics are how you notice.
+An aggregate of 42 upstream sources changes every day for reasons nobody here controls. The published statistics are how you notice.
 
 ## The numbers, and what they are for
 
@@ -31,7 +31,7 @@ None of those is a problem in itself. The point is that **a list which can grow 
 
 **On anything shared or important**:
 
-- **Pin a version.** Download a build you tested and serve it locally rather than pulling `latest` automatically. The Docker image exists for exactly this
+- **Pin a version.** Download a build you tested and serve it locally rather than pulling `latest` automatically, and verify it against the published SHA-256
 - **Diff before adopting.** Compare the new file against the one you are running and look at what appeared. `comm -13 old.txt new.txt | head -50` is enough to spot a category that was not there yesterday
 - **Watch the size.** A sudden drop matters as much as a jump: a source failing to download means protection you think you have and do not
 

@@ -2,7 +2,7 @@
 
 ## What you are actually installing
 
-A single aggregate of 46 upstream lists, deduplicated daily. It is not category-selectable, and the categories go well beyond security:
+A single aggregate of 42 upstream lists, deduplicated daily. It is not category-selectable, and the categories go well beyond security:
 
 | Category | Roughly |
 | --- | --- |
@@ -20,7 +20,7 @@ The live breakdown is published on the [site](https://fabriziosalmi.github.io/bl
 
 **A personal device or a lab**, where you can whitelist quickly when something breaks and nobody else is affected.
 
-**A network where you can afford false positives.** Six million domains from 46 sources will occasionally block something you wanted.
+**A network where you can afford false positives.** Six million domains from 42 sources will occasionally block something you wanted.
 
 ## Who it does not fit
 

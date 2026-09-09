@@ -1,6 +1,6 @@
 # Domains Blacklist Wiki
 
-A daily-built aggregate of 46 curated upstream blocklists, published with per-source attribution and verified licences, in plain, Unbound and RPZ formats. Currently around **6 million domains**.
+A daily-built aggregate of 42 curated upstream blocklists, published with per-source attribution and verified licences, in plain, Unbound and RPZ formats. Currently around **6 million domains**.
 
 The repository documentation covers installation and operation: [user guide](https://github.com/fabriziosalmi/blacklists/blob/main/docs/USER_GUIDE.md), [troubleshooting](https://github.com/fabriziosalmi/blacklists/blob/main/docs/TROUBLESHOOTING.md), [performance](https://github.com/fabriziosalmi/blacklists/blob/main/docs/PERFORMANCE.md), [maintenance](https://github.com/fabriziosalmi/blacklists/blob/main/docs/MAINTENANCE.md), and [SOURCES.md](https://github.com/fabriziosalmi/blacklists/blob/main/SOURCES.md) for the licence and attribution map. This wiki covers the decisions around it.
 
@@ -20,7 +20,7 @@ https://github.com/fabriziosalmi/blacklists/releases/download/latest/unbound_bla
 https://github.com/fabriziosalmi/blacklists/releases/download/latest/rpz_blacklist.txt
 ```
 
-Plain for Pi-hole, AdGuard, uBlock Origin and Squid; Unbound; RPZ for BIND and PowerDNS. There is also a Docker image for a local mirror.
+Plain for Pi-hole, AdGuard, uBlock Origin and Squid; Unbound; RPZ for BIND and PowerDNS. For a local mirror, fetch the release asset on a schedule and serve it statically.
 
 ## The thing the README says and everyone should read twice
 

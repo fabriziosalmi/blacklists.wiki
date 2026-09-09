@@ -1,6 +1,6 @@
 # When something legitimate is blocked
 
-Six million domains from 46 sources will eventually block something you wanted. This is the workflow, in the order you actually need it.
+Six million domains from 42 sources will eventually block something you wanted. This is the workflow, in the order you actually need it.
 
 ## First, confirm it is the list
 
@@ -11,6 +11,30 @@ grep -x "the-domain.example" blacklist.txt
 Or query your resolver directly and see whether it returns the sinkhole. Two minutes here saves an hour of blaming the wrong thing: an expired certificate and a blocked domain look identical in a browser.
 
 Check the **exact** name that failed. A page often breaks because a CDN or an API subdomain is blocked while the main domain resolves fine, and the browser console tells you which.
+
+### The name that failed may not be the name that is listed
+
+Ask the search box on <https://fabriziosalmi.github.io/blacklists/> rather than
+guessing: it answers for the exact domain **and** tells you if a parent is listed
+instead.
+
+That distinction decides how bad the problem is, because the formats do not agree:
+
+| Format | A listed `example.com` blocks |
+| --- | --- |
+| **Pi-hole** (gravity) | `example.com` only |
+| **AdGuard Home**, **uBlock Origin** | typically subdomains too |
+| **Unbound** (`local-zone ... static`) | the entire subtree |
+| **BIND / PowerDNS RPZ** | the exact name |
+
+So a blocked **apex of a shared-hosting suffix** — `pages.dev`, `webflow.io`,
+`web.core.windows.net` — is invisible on Pi-hole and takes down every site under
+it on Unbound. This is not hypothetical: a parser bug published exactly those
+apexes until September 2026
+([announcement](https://github.com/fabriziosalmi/blacklists/discussions/44)).
+Those names are now in `sources/protected.txt`, which fails the build rather than
+shipping, but the asymmetry between formats is permanent and worth knowing when
+you diagnose.
 
 ## Then unblock it locally, now
 

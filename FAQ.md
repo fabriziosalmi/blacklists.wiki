@@ -38,11 +38,11 @@ Check before deploying. It is a different proposition from a default install's f
 
 ### Can I run a local mirror?
 
-Yes, there is a Docker image, and mirroring is the right approach for anything shared: you control when a change reaches your network.
+Mirroring is the right approach for anything shared: you control when a change reaches your network. Fetch the release asset on a schedule and serve it with any static web server, then check it against the SHA-256 published on the statistics page. There is no image published by this project.
 
 ### Is the list GPL-3.0?
 
-The **tooling** is. The **generated list is not**: it is an aggregate of third-party lists, each under its own licence, with an attribution header pointing at `SOURCES.md`. That distinction matters if you redistribute. See [Redistributing it](Redistributing-It).
+**Yes, both.** The tooling and the generated list are `GPL-3.0-only`. The list is a combined work - sources merged and deduplicated into one file - so the licences of the inputs govern the whole. This changed in September 2026; the wiki previously said the opposite. See [Redistributing it](Redistributing-It) and [`LICENSING.md`](https://github.com/fabriziosalmi/blacklists/blob/main/LICENSING.md).
 
 ### Can I use it in a commercial product?
 
